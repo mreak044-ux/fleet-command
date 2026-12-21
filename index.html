@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fleet Command</title>
+<meta name="claude:search" content="Website for Fleet Command, a free space fleet battle game for Windows. Download the game, see pictures, learn how to play online with friends and look up the controls. Dark space look with large battle pictures.">
+<meta name="description" content="Fleet Command is a free space fleet game for Windows. Fly the ships yourself, run a war on a galaxy map, and play with friends.">
+<link rel="icon" href="img/icon.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:title" content="Fleet Command">
+<meta property="og:description" content="Free space fleet battles for Windows, alone or with friends.">
+<meta property="og:image" content="https://mreak044-ux.github.io/fleet-command/img/fight.jpg">
+<style>
+@font-face{font-family:"Chakra Petch";src:url(fonts/ChakraPetch-500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Chakra Petch";src:url(fonts/ChakraPetch-700.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{color-scheme:dark;--bg:#07090c;--deep:#0e151b;--ink:#eef0ea;--dim:#a9b3b8;--line:#2a353d;--sun:#ffc12e}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.6 "Chakra Petch",ui-sans-serif,system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:4px}
+h1,h2,h3{font-weight:700;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(44px,7vw,84px)}h2{font-size:clamp(30px,4.2vw,48px)}h3{font-size:21px}
+p{margin:0;max-width:62ch}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.band{padding:clamp(48px,7vw,104px) max(5vw,16px)}
+.in{max-width:1240px;margin:auto}
+nav{position:sticky;top:0;z-index:5;background:#07090cee;border-bottom:1px solid var(--line);padding:0 max(5vw,16px)}
+nav div{display:flex;gap:6px 26px;align-items:center;max-width:1240px;margin:auto;min-height:60px;overflow-x:auto}
+nav a{flex:none;text-decoration:none;padding:10px 0;font-size:16px}nav a:first-child{font-weight:700;font-size:19px;margin-right:auto}
+nav a:hover{color:var(--sun)}
+.hero{position:relative;min-height:min(86vh,860px);display:flex;align-items:flex-end;background:#050607 url(img/hero.jpg) 60% 30%/cover}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(to top,#07090c 4%,#07090ca6 48%,transparent 78%)}
+.hero{padding-bottom:clamp(28px,4vw,52px)}.hero .in{position:relative;width:100%}
+.hero p{font-size:20px;margin:18px 0 28px;max-width:46ch}
+.get{display:inline-flex;align-items:center;min-height:56px;padding:0 30px;background:var(--sun);color:#16110a;font-weight:700;font-size:19px;text-decoration:none;clip-path:polygon(0 0,100% 0,100% 70%,calc(100% - 16px) 100%,0 100%)}
+.get:hover{background:#ffd467}
+.small{color:var(--dim);font-size:15px;margin-top:14px}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:clamp(24px,4vw,64px);align-items:center}
+.two.r{grid-template-columns:minmax(0,8fr) minmax(0,5fr)}.two.r>div{order:2}
+.two>div>p{margin-top:16px;color:#d5dad8}
+.deep{background:var(--deep)}
+.wide{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,44px);margin-top:36px}
+.wide p{margin-top:8px;color:#d5dad8}
+ol{margin:28px 0 0;padding:0;list-style:none;counter-reset:n;display:grid;gap:18px}
+ol li{counter-increment:n;display:grid;grid-template-columns:52px minmax(0,1fr);align-items:start}
+ol li::before{content:counter(n);font-weight:700;font-size:34px;line-height:.85;color:var(--sun)}
+.sun{background:var(--sun);color:#16110a}.sun p,.sun .two>div>p{color:#2b220f}.sun ol li::before{color:#16110a}
+.sun .get{background:#16110a;color:var(--ink)}.sun .get:hover{background:#33281a}
+.sun .two{align-items:start}
+table{border-collapse:collapse;width:100%;margin-top:28px}
+th,td{text-align:left;padding:11px 14px 11px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--dim);font-weight:500}
+footer{border-top:1px solid var(--line);padding:32px max(5vw,16px);color:var(--dim);font-size:15px}
+@media(max-width:820px){.two,.two.r,.wide{grid-template-columns:minmax(0,1fr)}.two.r>div{order:0}.hero{background-position:72% 20%}table{font-size:15px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav><div><a href="#top">Fleet Command</a><a href="#game">The game</a><a href="#friends">Play with friends</a><a href="#controls">Controls</a><a href="#download">Download</a></div></nav>
+
+<header class="hero band" id="top"><div class="in">
+<h1>Fleet Command</h1>
+<p>Space fleet battles for Windows. Fly the ships yourself, run the war on a galaxy map, and fight your friends for it.</p>
+<a class="get" href="download/FleetCommand-windows.zip">Download for Windows</a>
+<p class="small">Free. 54 MB zip, nothing to install.</p>
+</div></header>
+
+<main>
+<section class="band" id="game"><div class="in two">
+<div><h2>You are on the bridge, not above it</h2>
+<p>Take any ship in your fleet and fight in it: cannons, rail guns, missiles, point defense, smoke and carriers with their own fighters. Armor, engines, reactor and guns all break separately, and your crew repairs them while the shooting goes on.</p>
+<p>Switch to another ship at any time, or give orders to the whole fleet from the tactical map.</p></div>
+<img src="img/battle.jpg" width="1600" height="900" alt="Flying a Cobolt heavy ship behind its engines, with an enemy cruiser locked and damage maps of both ships on screen">
+</div></section>
+
+<section class="band deep"><div class="in two r">
+<div><h2>Conquest: one map, every player an empire</h2>
+<p>A turn based war on a 10x10, 15x15, 20x20 or 30x30 map. Everyone starts with a home system, two fleets, a shipyard and the full tech tree. You all give orders at the same time, then the fleets move.</p>
+<p>When two players meet, you fight it out live. Hold 60% of the systems and the war is yours. Computer players fill the empty seats, and the game saves every turn.</p></div>
+<img src="img/conquest.jpg" loading="lazy" width="1600" height="900" alt="Conquest map on turn 34: six empires in different colors on a 20 by 20 hex map, with their fleets on it">
+</div></section>
+
+<section class="band"><div class="in">
+<h2>Build the fleet you want</h2>
+<div class="wide">
+<div><h3>33 warships</h3><p>From 30 meter destroyers to battleships, carriers and a stealth cruiser. Unlock and upgrade yours along the tech tree.</p></div>
+<div><h3>A campaign of your own</h3><p>You lost the war. Take the old territory back from three rival powers, pirates and the Drift Clans, who harpoon and steal ships from inside dead space.</p></div>
+<div><h3>Commanders</h3><p>Every fleet has a captain or admiral with skills of their own. Veterans get better, get promoted, and can be moved to the fleet that needs them.</p></div>
+</div>
+<img style="margin-top:40px" src="img/tech.jpg" loading="lazy" width="1600" height="900" alt="The tech tree, with lines of destroyers, cruisers, carriers and capital ships to unlock">
+</div></section>
+
+<section class="band sun" id="friends"><div class="in two">
+<div><h2>Play with friends</h2>
+<p>Play Conquest, battle each other, or fly on the same side. One of you hosts and the others join. There is no account and no server to pay for.</p></div>
+<ol>
+<li><p>Everyone downloads the same version. Open the game and pick <b>Multiplayer</b>.</p></li>
+<li><p>One player picks <b>Host a game</b>. On the same wifi the others see it in their list. For the internet, set <b>Friends join from</b> to <b>Anywhere</b> first.</p></li>
+<li><p>Send your friends the code on the screen. They type it in and pick <b>Join with the code</b>.</p></li>
+<li><p>If Windows asks whether the game may use the network, allow it. If a friend still can't join over the internet, the host's router is blocking it: use <a href="relay.html">the free helper server</a>.</p></li>
+</ol>
+</div></section>
+
+<section class="band" id="controls"><div class="in">
+<h2>Controls</h2>
+<p style="margin-top:16px;color:#d5dad8">Mouse and keyboard, an Xbox style controller or a Logitech flight stick. The full list is in the game under Settings, Controls.</p>
+<table><thead><tr><th>Action</th><th>Keyboard and mouse</th><th>Controller</th></tr></thead><tbody id="keys"></tbody></table>
+</div></section>
+
+<section class="band deep" id="download"><div class="in two">
+<div><h2>Download</h2>
+<p>For 64-bit Windows 10 and 11. Any graphics card with OpenGL 3.3 runs it.</p>
+<p style="margin-top:26px"><a class="get" href="download/FleetCommand-windows.zip">Download for Windows</a></p>
+<p class="small">Version 1.0, 54 MB</p></div>
+<ol>
+<li><p>Right click the zip and pick <b>Extract All</b>.</p></li>
+<li><p>Open <b>FleetCommand.exe</b>.</p></li>
+<li><p>The first time, Windows may show a blue "Windows protected your PC" box, because this is a small game without a paid certificate. Pick <b>More info</b>, then <b>Run anyway</b>.</p></li>
+</ol>
+</div></section>
+</main>
+<footer><div class="in">Fleet Command, made with Godot. Font: Chakra Petch, SIL Open Font License.</div></footer>
+<script>
+{const K=[["Steer","Mouse, or W A S D","Left stick"],["Throttle","Mouse wheel, R and F","RT and LT"],["Fire, hold to keep firing","Left click or Space","A"],["Target the enemy near the cursor","Middle click","B"],["Missiles","G","Back"],["Rail gun","V","Right stick click"],["Smoke, mines or flares","B","LB and RB"],["Boost","Shift","Right stick click"],["Next ship, hold for the list","N","D-pad left and right"],["Tactical map","M","Hold X"],["Warp","J","X"],["Crew repair","P","Hold Back"]];
+document.getElementById("keys").innerHTML=K.map(r=>"<tr>"+r.map(c=>"<td>"+c+"</td>").join("")+"</tr>").join("")}
+</script>
+</body>
+</html>

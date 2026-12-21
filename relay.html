@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Fleet Command helper server</title>
+<meta name="claude:search" content="How to set up the free helper server for Fleet Command, for when a router blocks friends from joining over the internet.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:"Chakra Petch";src:url(fonts/ChakraPetch-500.woff2) format("woff2");font-weight:500}
+@font-face{font-family:"Chakra Petch";src:url(fonts/ChakraPetch-700.woff2) format("woff2");font-weight:700}
+:root{color-scheme:dark}*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#07090c;color:#eef0ea;font:500 17px/1.6 "Chakra Petch",system-ui,sans-serif;padding:clamp(28px,6vw,80px) max(5vw,16px)}
+main{max-width:760px;margin:auto}h1{font-size:clamp(32px,5vw,48px);line-height:1.08;margin:18px 0}
+a{color:#ffc12e;text-underline-offset:4px}li{margin:14px 0}ol{padding-left:26px}
+code{background:#16202a;padding:2px 7px;overflow-wrap:anywhere}
+</style></head><body><main>
+<a href="index.html">Back to Fleet Command</a>
+<h1>The free helper server</h1>
+<p>You only need this if friends can't join over the internet. The helper passes messages between the players. One person sets it up once, and everyone uses its address. It runs on Cloudflare's free plan.</p>
+<ol>
+<li>Make a free account at <a href="https://dash.cloudflare.com/sign-up">cloudflare.com</a> and install <a href="https://nodejs.org">Node.js</a>.</li>
+<li>Put these three files in one folder: <a href="relay/worker.js" download>worker.js</a>, <a href="relay/wrangler.jsonc" download>wrangler.jsonc</a>, <a href="relay/package.json" download>package.json</a>.</li>
+<li>Open a terminal in that folder. Run <code>npm install</code>, then <code>npx wrangler deploy</code>. It asks you to sign in the first time.</li>
+<li>It prints an address like <code>https://fleet-relay.yourname.workers.dev</code>.</li>
+<li>In the game, open <b>Multiplayer</b>, set <b>Friends join from</b> to <b>Anywhere</b> and paste that address under <b>Helper server</b>. Everyone uses the same address.</li>
+</ol>
+</main></body></html>
