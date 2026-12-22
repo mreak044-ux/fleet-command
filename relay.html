@@ -15,10 +15,10 @@ code{background:#16202a;padding:2px 7px;overflow-wrap:anywhere}
 <h1>The free helper server</h1>
 <p>You only need this if friends can't join over the internet. The helper passes messages between the players. One person sets it up once, and everyone uses its address. It runs on Cloudflare's free plan.</p>
 <ol>
-<li>Make a free account at <a href="https://dash.cloudflare.com/sign-up">cloudflare.com</a> and install <a href="https://nodejs.org">Node.js</a>.</li>
-<li>Put these three files in one folder: <a href="relay/worker.js" download>worker.js</a>, <a href="relay/wrangler.jsonc" download>wrangler.jsonc</a>, <a href="relay/package.json" download>package.json</a>.</li>
-<li>Open a terminal in that folder. Run <code>npm install</code>, then <code>npx wrangler deploy</code>. It asks you to sign in the first time.</li>
-<li>It prints an address like <code>https://fleet-relay.yourname.workers.dev</code>.</li>
-<li>In the game, open <b>Multiplayer</b>, set <b>Friends join from</b> to <b>Anywhere</b> and paste that address under <b>Helper server</b>. Everyone uses the same address.</li>
+<li>Make a free account at <a href="https://dash.cloudflare.com/sign-up">cloudflare.com</a>.</li>
+<li>Open <a href="https://deploy.workers.cloudflare.com/?url=https://github.com/mreak044-ux/fleet-command/tree/main/relay">this setup link</a>, connect a GitHub account when it asks, and press the deploy button.</li>
+<li>It gives you an address like <code>https://fleet-relay.yourname.workers.dev</code>.</li>
+<li>In the game, everyone opens Multiplayer, sets <b>Friends join from</b> to <b>Anywhere</b> and pastes that address under <b>Helper server</b>. One hosts, the others type the 5-letter code.</li>
 </ol>
+<p>Prefer a terminal? Put <a href="relay/worker.js">worker.js</a>, <a href="relay/wrangler.jsonc">wrangler.jsonc</a> and <a href="relay/package.json">package.json</a> in one folder, then run <code>npm install</code> and <code>npx wrangler deploy</code>.</p>
 </main></body></html>
