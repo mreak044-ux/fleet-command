@@ -1,4 +1,4 @@
-// Fleet Command relay: passes messages between players in a room. Runs on Cloudflare's free plan.
+// Outer Reach relay: passes messages between players in a room. Runs on Cloudflare's free plan.
 // wss://<this worker>/room/ABCDE?role=host   opens the room; role=join joins it.
 // Binary messages are [to][from][...]: to = 0 goes to everyone else, 1 is the host. The relay fills in [from].
 import { DurableObject } from "cloudflare:workers";
@@ -9,7 +9,7 @@ const BIG = 1024 * 1024; // largest message
 export default {
   async fetch(req, env) {
     const m = new URL(req.url).pathname.match(/^\/room\/([A-HJ-NP-Z2-9]{5})$/);
-    if (!m) return new Response("Fleet Command relay is running.\n");
+    if (!m) return new Response("Outer Reach relay is running.\n");
     if (req.headers.get("Upgrade") !== "websocket") return new Response("WebSocket only", { status: 426 });
     return env.ROOM.get(env.ROOM.idFromName(m[1])).fetch(req);
   },

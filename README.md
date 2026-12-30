@@ -1,4 +1,4 @@
-# Fleet Command
+# Outer Reach
 
 Free space fleet battles for Windows, alone or with friends.
 
