@@ -1,4 +1,4 @@
-# Outer Reach
+# Fallen Admiralty
 
 Free space fleet battles for Windows, alone or with friends.
 
