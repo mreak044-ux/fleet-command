@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <title>Fallen Admiralty</title>
-<meta name="claude:search" content="Website for Fallen Admiralty, a free space fleet battle game for Windows. Download the game, see pictures, learn how to play online with friends and look up the controls. Dark space look with large battle pictures.">
-<meta name="description" content="Fallen Admiralty is a free space fleet game for Windows. Fly the ships yourself, run a war on a galaxy map, and play with friends.">
+<meta name="claude:search" content="Website for Fallen Admiralty, a space fleet battle game for Windows with a demo coming to Steam. See pictures, read about playing online with friends and look up the controls. Dark space look with large battle pictures.">
+<meta name="description" content="Fallen Admiralty is a space fleet game for Windows, with a demo coming to Steam. Fly the ships yourself, run a war on a galaxy map, and play with friends.">
 <link rel="icon" href="img/icon.png">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta property="og:title" content="Fallen Admiralty">
-<meta property="og:description" content="Free space fleet battles for Windows, alone or with friends.">
+<meta property="og:description" content="Space fleet battles for Windows, alone or with friends. Demo coming to Steam.">
 <meta property="og:image" content="https://mreak044-ux.github.io/fleet-command/img/fight.jpg">
 <style>
 @font-face{font-family:"Chakra Petch";src:url(fonts/ChakraPetch-500.woff2) format("woff2");font-weight:500;font-display:swap}
@@ -33,8 +33,7 @@ nav a:hover{color:var(--sun)}
 .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(to top,#07090c 4%,#07090ca6 48%,transparent 78%)}
 .hero{padding-bottom:clamp(28px,4vw,52px)}.hero .in{position:relative;width:100%}
 .hero p{font-size:20px;margin:18px 0 28px;max-width:46ch}
-.get{display:inline-flex;align-items:center;min-height:56px;padding:0 30px;background:var(--sun);color:#16110a;font-weight:700;font-size:19px;text-decoration:none;clip-path:polygon(0 0,100% 0,100% 70%,calc(100% - 16px) 100%,0 100%)}
-.get:hover{background:#ffd467}
+.hero .soon{margin:0;color:var(--sun);font-weight:700;font-size:clamp(22px,2.6vw,30px);max-width:none}
 .small{color:var(--dim);font-size:15px;margin-top:14px}
 .two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:clamp(24px,4vw,64px);align-items:center}
 .two.r{grid-template-columns:minmax(0,8fr) minmax(0,5fr)}.two.r>div{order:2}
@@ -46,7 +45,6 @@ ol{margin:28px 0 0;padding:0;list-style:none;counter-reset:n;display:grid;gap:18
 ol li{counter-increment:n;display:grid;grid-template-columns:52px minmax(0,1fr);align-items:start}
 ol li::before{content:counter(n);font-weight:700;font-size:34px;line-height:.85;color:var(--sun)}
 .sun{background:var(--sun);color:#16110a}.sun p,.sun .two>div>p{color:#2b220f}.sun ol li::before{color:#16110a}
-.sun .get{background:#16110a;color:var(--ink)}.sun .get:hover{background:#33281a}
 .sun .two{align-items:start}
 table{border-collapse:collapse;width:100%;margin-top:28px}
 th,td{text-align:left;padding:11px 14px 11px 0;border-bottom:1px solid var(--line);vertical-align:top}
@@ -57,13 +55,13 @@ footer{border-top:1px solid var(--line);padding:32px max(5vw,16px);color:var(--d
 </style>
 </head>
 <body>
-<nav><div><a href="#top">Fallen Admiralty</a><a href="#game">The game</a><a href="#friends">Play with friends</a><a href="#controls">Controls</a><a href="#download">Download</a></div></nav>
+<nav><div><a href="#top">Fallen Admiralty</a><a href="#game">The game</a><a href="#friends">Play with friends</a><a href="#controls">Controls</a><a href="#demo">Demo</a></div></nav>
 
 <header class="hero band" id="top"><div class="in">
 <h1>Fallen Admiralty</h1>
 <p>Space fleet battles for Windows. Fly the ships yourself, run the war on a galaxy map, and fight your friends for it.</p>
-<a class="get" href="download/FallenAdmiralty-windows.zip">Download for Windows</a>
-<p class="small">Free. 98 MB zip, nothing to install.</p>
+<p class="soon">Stay tuned. A demo is coming to Steam.</p>
+<p class="small">There is no download here for now.</p>
 </div></header>
 
 <main>
@@ -98,7 +96,7 @@ footer{border-top:1px solid var(--line);padding:32px max(5vw,16px);color:var(--d
 <div><h2>Play with friends</h2>
 <p>Play Conquest, where you can take over some of a teammate's ships in battle, or pick one of ten kinds of battles, from duels to hide and seek inside an electric storm, or defend a starbase together against growing waves. Save a game and go on another day. One of you hosts and the others join. There is no account and no server to pay for.</p></div>
 <ol>
-<li><p>Everyone downloads the same version. Open the game and pick <b>Multiplayer</b>.</p></li>
+<li><p>Everyone needs the same version of the full game. Open the game and pick <b>Multiplayer</b>.</p></li>
 <li><p>One player picks <b>Host a game</b>. On the same wifi the others see it in their list. For the internet, set <b>Friends join from</b> to <b>Anywhere</b> first.</p></li>
 <li><p>Send your friends the code on the screen. They type it in and pick <b>Join with the code</b>.</p></li>
 <li><p>If Windows asks whether the game may use the network, allow it. If a friend still can't join over the internet, the host's router is blocking it: use <a href="relay.html">the free helper server</a>.</p></li>
@@ -111,16 +109,10 @@ footer{border-top:1px solid var(--line);padding:32px max(5vw,16px);color:var(--d
 <table><thead><tr><th>Action</th><th>Keyboard and mouse</th><th>Controller</th></tr></thead><tbody id="keys"></tbody></table>
 </div></section>
 
-<section class="band deep" id="download"><div class="in two">
-<div><h2>Download</h2>
-<p>For 64-bit Windows 10 and 11. Any graphics card with OpenGL 3.3 runs it. On an older laptop the game picks lower graphics settings by itself; you can change them in Settings.</p>
-<p style="margin-top:26px"><a class="get" href="download/FallenAdmiralty-windows.zip">Download for Windows</a></p>
-<p class="small">Version 4.9, 98 MB</p></div>
-<ol>
-<li><p>Right click the zip and pick <b>Extract All</b>.</p></li>
-<li><p>Open <b>FallenAdmiralty.exe</b>.</p></li>
-<li><p>The first time, Windows may show a blue "Windows protected your PC" box, because this is a small game without a paid certificate. Pick <b>More info</b>, then <b>Run anyway</b>.</p></li>
-</ol>
+<section class="band deep" id="demo"><div class="in">
+<h2>Stay tuned for the demo</h2>
+<p style="margin-top:16px;color:#d5dad8">Fallen Admiralty is getting a demo on Steam. The download that used to be here is closed until then, and this page will link to the demo as soon as it is out.</p>
+<p class="small">For 64-bit Windows 10 and 11.</p>
 </div></section>
 </main>
 <footer><div class="in">Fallen Admiralty, made with Godot. Font: Chakra Petch, SIL Open Font License.</div></footer>
